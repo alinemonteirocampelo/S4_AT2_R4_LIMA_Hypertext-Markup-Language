@@ -164,128 +164,6 @@
             </table>
         </section>
 <hr
-        <!-- Tabela de preços logo após o último produto -->
-
-    <body>
-
-        <h1>Configyração de hardware</h1>
-
-        <hr>
-
-        <!-- Configuração de hardware-->
-        
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="PixelGear eSports - Loja especializada em computadores e periféricos gamers.">
-    <title>PixelGear eSports | Monte seu Setup</title>
-</head>
-
-<body>
-
-    <h1>PixelGear eSports</h1>
-    <h2>O Setup dos Seus Sonhos Começa Aqui!</h2>
-
-    <p>
-        Somos uma loja especializada em equipamentos para gamers.
-        Preencha o formulário para montar seu setup ideal!
-    </p>
-
-    <hr>
-
-    <form action="#" method="post">
-
-        <!-- Grupo 1: Dados do Cliente -->
-        <fieldset>
-            <legend><strong>1. Dados do Cliente</strong></legend>
-
-            <p>
-                <label for="nome">Nome completo:*</label><br>
-                <input type="text" id="nome" name="nome"
-                    placeholder="Digite seu nome" required>
-            </p>
-
-            <p>
-                <label for="email">E-mail:*</label><br>
-                <input type="email" id="email" name="email"
-                    placeholder="seuemail@exemplo.com" required>
-            </p>
-
-            <p>
-                <label for="telefone">Telefone:</label><br>
-                <input type="tel" id="telefone" name="telefone"
-                    placeholder="(00) 00000-0000">
-            </p>
-        </fieldset>
-
-        <br>
-
-        <!-- Grupo 2: Escolha dos Produtos -->
-        <fieldset>
-            <legend><strong>2. Escolha dos Produtos</strong></legend>
-
-            <p>
-                <label for="produto">Escolha seu produto principal:*</label><br>
-                <select id="produto" name="produto" required>
-                    <option value="">-- Selecione um produto --</option>
-                    <option value="pc">PC Beast Edition - R$ 6.999,00</option>
-                    <option value="teclado">Teclado Gamer RGB - R$ 249,90</option>
-                    <option value="mouse">Mouse Gamer - R$ 129,90</option>
-                    <option value="headset">Headset Gamer - R$ 199,90</option>
-                </select>
-            </p>
-
-            <p>
-                <strong>Quais periféricos deseja adicionar?</strong><br>
-
-                <input type="checkbox" id="teclado" name="adicionais[]" value="teclado">
-                <label for="teclado">Teclado Gamer RGB - R$ 249,90</label><br>
-
-                <input type="checkbox" id="mouse" name="adicionais[]" value="mouse">
-                <label for="mouse">Mouse Gamer - R$ 129,90</label><br>
-
-                <input type="checkbox" id="headset" name="adicionais[]" value="headset">
-                <label for="headset">Headset Gamer - R$ 199,90</label>
-            </p>
-        </fieldset>
-
-        <br>
-
-       <body> 
-<body>
-    <h1>Configuração de Hardeware</h1>
-    <hr>
-    <!--Configuração de Hardware-->
-    <fieldset>
-    <legend>Escolha a placa de vídeo principal</legend>
-    <p>
-    <select name="GPU" id="GPU" required>
-        <option value="">Selecione uma das placas</option>
-        <option value="rtx_4080">NVIDIA GeForce RTX 4080</option>
-        <option value="rtx_4070_ti">NVIDIA GeForce RTX 4070 Ti</option>
-        <option value="rtx_4060_ti">NVIDIA GeForce RTX 4060 Ti</option>
-        <option value="rx_7900_xtx">AMD Radeon RX 7900 XTX</option>
-    </select>
-    </p>
-
-    <p>
-        <strong>Obejetivo de desempenho:</strong>
-        <input type="radio" name="desempenho" value="alta" required> Alta
-        <input type="radio" name="desempenho" value="media" required> Média
-        <input type="radio" name="desempenho" value="baixa" required> Baixa
-        <label for="media">Média</label>
-        <label for="baixa">Baixa</label>                                        
-        <label for="alta">Alta</label>
-
-        </strong>
-    </p>
-    
-
-    </fieldset>
-</body>
-
     <!-- Tabela de preços -->
     <h2>Tabela de Preços - PixelGear eSports</h2>
 
@@ -325,15 +203,86 @@
         </tbody>
     </table>
 
-    <hr>
+ <!-- Grupo 01 dados do cliente em fildset -->
+        <Fieldset>
+            <legend><strong>1. Dados do Cliente</strong></legend>
+            <p>
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome aqui." required>
 
-    <!-- Rodapé -->
-    <footer>
-        <p>&copy; 2026 PixelGear eSports - Todos os direitos reservados.</p>
-    </footer>
+            <p>
+            <label for="email">E-mail</label>
+            <input type="text" id="email" name="email" placeholder="Digite seu e-mail aqui." required>
+            <p>
 
-</body>
-</html>
+            </p>
+            <label for="Whatsapp">Whatsapp</label>
+            <input type="text" id="Whatsapp" name="Whatsapp" placeholder="(19) 99999-1234" required>
+            </p>
+
+    <!-- Grupo 02 Configuração de hardware -->
+        </Fieldset>
+            <legend><strong>2. preferências do hardware</strong></legend>
+            <p>
+                <label for ="gpu">Escolha a placa de vídeo </label>
+                    <select id="gpu" name="gpu" required>
+                        <option value="">--Selecione uma GPU--</option>
+                        <option value="gtx1650">NVIDIA GTX 1650 4GB</option>
+                        <option value="gtx1651">NVIDIA GTX 1651 8GB</option>
+                        <option value="rtx1652">NVIDIA RTX 1652 16GB</option>
+            </select>
+        </p>
+        <section>
+        <form>
+
+<p>
+    <strong>Serviços e Adicionais Desejados</strong>
+    <br>
+        <input type="radio" id="jogos" name="objetivo" value="jogos" checked></input>
+        <label for="jogos">Jogos eletrônicos</label>
+        <br>
+        <input type="radio" id="streaming" name="objetivo" value="streaming"></input>
+        <label for="streaming">Live sream / Conteúdos de conteúdo</label>
+        <br>
+        <input type="radio" id="trabalho" name="objetivo" value="trabalho"></input>
+        <label for = "trabalho">Jogos eletrônicos</label>
+</p>
+
+<p>
+    <strong>Serviços e Adicionais Desejados Opicional</strong>
+    <br>
+        <input type="checkbox" id="rgb" name="adicionais" value="RGB Extra" >
+        <label for="rgb">Fita LED EFB adicional no gabinete</label>
+        <br>
+        <input type="checkbox" id="rgb" name="adicionais" value="RGB Extra" >
+        <label for="rgb">Fita LED EFB adicional no gabinete</label>
+        <br>
+        <input type="checkbox" id="overclock" name="adicionais" value="Overclock" >
+        <label for="overclock">Perfil de overclock configurado na BIOS</label>
+        <br>
+        <input type="checkbox" id="garantia_estendida" name="objetivos" value="garantia_3_anos" >
+        <label for = "garantia_estendida">garantia estendida por 3 anos PixelGear</label>
+</p>
+<p>
+    <label for="observacoes">Observações ou Dúvidas Específicas:</label><br>
+            <textarea id="observacoes" name="observacoes" rows="4" cols="50" 
+                placeholder="Descreva jogos específicos que pretende rodar ou preferências de marcas..."></textarea>
+            </p>
+
+            <p>
+                <label for="foto_referencia">Anexar Print ou Foto do Setup de Referência:</label><br>
+                <input type="file" id="foto_referencia" name="foto_referencia" accept="image/*">
+            </p>
+        </fieldset>
+    
+        <br>
+
+        <button type="submit">🚀 ENVIAR SOLICITAÇÃO DE ORÇAMENTO</button>
+        <button type="reset">🧹 Limpar Campos</button>
+
+    </form>
+    </section>
+
 
 
     </main>
@@ -343,5 +292,9 @@
         <p>&copy; 2026 PixelGear eSports - Todos os direitos reservados.</p>
     </footer>
 
+
 </body>
 </html>
+
+
+    
